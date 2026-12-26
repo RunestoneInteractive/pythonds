@@ -110,12 +110,9 @@ insertion_anim_init = function(divid)
     <title>Self Check</title>
     <exercise label="question_sort_3">
       <statement>
-        <dl>
-          <li>
-            <title>Q-3:  Suppose you have the following list of numbers to sort: &lt;br&gt;</title>
-            <p>[15, 5, 4, 18, 12, 19, 14, 10, 8, 20] which list represents the partially sorted list after three complete passes of insertion sort?</p>
-          </li>
-        </dl>
+        <p>Q-3: Suppose you have the following list of numbers to sort:</p>
+        <p><c>[15, 5, 4, 18, 12, 19, 14, 10, 8, 20]</c></p>
+        <p>Which list represents the partially sorted list after three complete passes of insertion sort?</p>
       </statement>
       <choices>
         <choice>
