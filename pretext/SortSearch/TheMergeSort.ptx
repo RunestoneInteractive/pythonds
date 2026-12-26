@@ -176,7 +176,9 @@ merge_anim_init = function(divid)
     <title>Self Check</title>
     <exercise label="question_sort_5">
       <statement>
-        <p>Q-3: Given the following list of numbers: &lt;br&gt; [21, 1, 26, 45, 29, 28, 2, 9, 16, 49, 39, 27, 43, 34, 46, 40] &lt;br&gt; which answer illustrates the list to be sorted after 3 recursive calls to mergesort?</p>
+        <p>Q-3: Given the following list of numbers:</p>
+        <p><c>[21, 1, 26, 45, 29, 28, 2, 9, 16, 49, 39, 27, 43, 34, 46, 40]</c></p>
+        <p>Which answer illustrates the list to be sorted after 3 recursive calls to mergesort?</p>
       </statement>
       <choices>
         <choice>
@@ -215,7 +217,9 @@ merge_anim_init = function(divid)
     </exercise>
     <exercise label="question_sort_6">
       <statement>
-        <p>Q-4: Given the following list of numbers: &lt;br&gt; [21, 1, 26, 45, 29, 28, 2, 9, 16, 49, 39, 27, 43, 34, 46, 40] &lt;br&gt; which answer illustrates the first two lists to be merged?</p>
+        <p>Q-4: Given the following list of numbers:</p>
+        <p><c>[21, 1, 26, 45, 29, 28, 2, 9, 16, 49, 39, 27, 43, 34, 46, 40]</c></p>
+        <p>Which answer illustrates the first two lists to be merged?</p>
       </statement>
       <choices>
         <choice>
@@ -228,7 +232,7 @@ merge_anim_init = function(divid)
         </choice>
         <choice>
           <statement>
-            <p>[[1, 2, 9, 21, 26, 28, 29, 45] and [16, 27, 34, 39, 40, 43, 46, 49]</p>
+            <p>[1, 2, 9, 21, 26, 28, 29, 45] and [16, 27, 34, 39, 40, 43, 46, 49]</p>
           </statement>
           <feedback>
             <p>These will be the last two lists merged</p>
